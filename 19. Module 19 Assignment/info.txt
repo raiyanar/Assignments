@@ -1,0 +1,29 @@
+Assignment on Module 19
+সংক্ষিপ্ত বিবরণ
+নিচের UI Design-টি ভালোভাবে দেখুন। আপনাকে এই Design অনুসরণ করে Next.js এবং Tailwind CSS ব্যবহার করে একটি সম্পূর্ণ Responsive Blog Website তৈরি করতে হবে। 
+
+
+উদাহরণস্বরূপ নিচে একটি ছবি জমা দেওয়া হল: আপনারা চাইলে আপনাদের মন মত করুন ডিজাইন করতে পারবেন।
+link: "info.jpeg"
+
+যা যা তৈরি করতে হবে:
+Header: Logo, Home, About, Blogs, Categories, Contact এবং Search Bar।
+Hero Section: Welcome Text, Heading এবং Explore Blogs Button।
+Latest Blogs: কমপক্ষে ৪টি Blog Card তৈরি করতে হবে।
+প্রতিটি Blog Card-এ Image, Category, Title, Description এবং Date থাকবে।
+Newsletter Subscription Section তৈরি করতে হবে।
+Footer: Logo, Quick Links এবং Social Media Links।
+
+প্রযুক্তি ও শর্তাবলি:
+Next.js ব্যবহার করতে হবে।
+Tailwind CSS দিয়ে সম্পূর্ণ Design করতে হবে।
+Website অবশ্যই Responsive হতে হবে।
+Header এবং Footer আলাদা Component হিসেবে তৈরি করতে হবে।
+নিজের পছন্দমতো Blog Image ও Content ব্যবহার করতে পারবেন।
+
+Submission Rules: 
+Vercel হোস্ট করতে হবে & Website-এর Live Link জমা দিতে হবে।
+
+WhatsApp Image 2026-12-02 at 17.28.06.jpeg
+সাইজ: ৯২ কেবি
+
