@@ -48,8 +48,7 @@ export default function Header() {
                 placeholder="Search blogs..."
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
-                //give text a dark color
-                className="text-indigo-950 border border-gray-300 rounded px-2 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 disabled"
+                className="text-indigo-950 border border-gray-300 rounded px-2 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </form>
 
@@ -58,13 +57,10 @@ export default function Header() {
                 Logout
               </button>
             ) : (
-              <div className="flex gap-2">
-                <Link href="/login" className="text-gray-600 hover:text-gray-900 text-sm">
-                  Login
-                </Link>
-                <Link href="/signup" className="bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700">
-                  Signup
-                </Link>
+              /* Desktop: Replaced Links with non-interactive spans */
+              <div className="flex items-center gap-3 select-none">
+                <span className="text-gray-400 text-sm cursor-not-allowed">Login</span>
+                <span className="bg-blue-600/50 text-white px-3 py-1 rounded text-sm cursor-not-allowed">Signup</span>
               </div>
             )}
           </nav>
@@ -112,17 +108,10 @@ export default function Header() {
                 Logout
               </button>
             ) : (
-              <div className="px-4 pt-2 pb-2 space-y-2">
-                <span className="block cursor-not-allowed">
-                  <Link href="/login" aria-disabled="true" tabIndex={-1} className="block px-4 py-2 text-gray-600 text-sm opacity-50 pointer-events-none">
-                    Login
-                  </Link>
-                </span>
-                <span className="block cursor-not-allowed">
-                  <Link href="/signup" aria-disabled="true" tabIndex={-1} className="block px-4 py-2 bg-blue-600 text-white rounded text-sm opacity-50 pointer-events-none">
-                    Signup
-                  </Link>
-                </span>
+              /* Mobile: Replaced Links with non-interactive spans */
+              <div className="px-4 pt-2 pb-2 space-y-2 select-none">
+                <span className="block px-4 py-2 text-gray-400 text-sm cursor-not-allowed">Login</span>
+                <span className="block px-4 py-2 bg-blue-600/50 text-white rounded text-sm cursor-not-allowed">Signup</span>
               </div>
             )}
           </div>
