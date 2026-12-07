@@ -49,7 +49,7 @@ export default function Header() {
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 //give text a dark color
-                className="text-indigo-950 border border-gray-300 rounded px-2 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="text-indigo-950 border border-gray-300 rounded px-2 py-1 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 disabled"
               />
             </form>
 
@@ -113,12 +113,16 @@ export default function Header() {
               </button>
             ) : (
               <div className="px-4 pt-2 pb-2 space-y-2">
-                <Link href="/login" className="block px-4 py-2 text-gray-600 hover:bg-gray-50 text-sm">
-                  Login
-                </Link>
-                <Link href="/signup" className="block px-4 py-2 bg-blue-600 text-white rounded text-sm">
-                  Signup
-                </Link>
+                <span className="block cursor-not-allowed">
+                  <Link href="/login" aria-disabled="true" tabIndex={-1} className="block px-4 py-2 text-gray-600 text-sm opacity-50 pointer-events-none">
+                    Login
+                  </Link>
+                </span>
+                <span className="block cursor-not-allowed">
+                  <Link href="/signup" aria-disabled="true" tabIndex={-1} className="block px-4 py-2 bg-blue-600 text-white rounded text-sm opacity-50 pointer-events-none">
+                    Signup
+                  </Link>
+                </span>
               </div>
             )}
           </div>
