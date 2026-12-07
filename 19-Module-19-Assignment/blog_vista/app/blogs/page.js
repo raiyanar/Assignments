@@ -16,7 +16,7 @@ export default function BlogsPage() {
         const params = new URLSearchParams(window.location.search);
         const q = params.get("q") || "";
 
-        const url = q ? `http://localhost:3000/api/blogs/search?q=${encodeURIComponent(q)}` : "http://localhost:3000/api/blogs";
+        const url = q ? `/api/blogs/search?q=${encodeURIComponent(q)}` : "/api/blogs";
 
         const res = await fetch(url);
         if (!res.ok) throw new Error("Failed to fetch blogs");

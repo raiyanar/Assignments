@@ -5,7 +5,7 @@ import Footer from "../../components/Footer";
 export const instant = false;
 
 async function CategoriesContent() {
-  const res = await fetch("http://localhost:3000/api/blogs", {
+  const res = await fetch("/api/blogs", {
     next: { revalidate: 60 },
   });
   const blogs = await res.json();
