@@ -1,7 +1,6 @@
 {
   "files.exclude": {
     "**/.jj": true,
-    "tst.py": true,
     "assignment-06-nodejs": true,
     "18. Module 18 Assignment": true,
     "17. Module 17 Back Connect": true,
@@ -54,6 +53,9 @@
     "0. PracticeNotOnlyOstad\\Frontend": true,
     ".kilo": true,
     ".gitignore": true,
-    "18. Module 19 Nextjs Practice": true
+    "18. Module 19 Nextjs Practice": true,
+    "19. Module 19 DSA": true,
+    "20. Module 20 DSA": true,
+    ".vscode": true
   }
 }

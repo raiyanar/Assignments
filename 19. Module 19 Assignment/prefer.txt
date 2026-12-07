@@ -1,0 +1,14 @@
+1. security packages or?
+2. how to buy .com and upload project live?
+3. times viewed count in blog card.
+4. setup swagger with details.
+5. save plan md file in components folder.
+6. save plan prompt.
+7. signup/login with google and others?
+
+**. Login page.
+**. signup page.
+**. header search bar to blogs page.
+**. read time in card
+**. make it look like photo.
+**. api list and detail to make frontend
