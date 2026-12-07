@@ -59,7 +59,7 @@ export default function Header() {
             ) : (
               /* Desktop: Replaced Links with non-interactive spans */
               <div className="flex items-center gap-3 select-none">
-                <span className="text-gray-400 text-sm cursor-not-allowed">Login</span>
+                <span className="bg-gray-600/50  px-3 py-1 text-black rounded text-sm cursor-not-allowed">Login</span>
                 <span className="bg-blue-600/50 text-white px-3 py-1 rounded text-sm cursor-not-allowed">Signup</span>
               </div>
             )}
