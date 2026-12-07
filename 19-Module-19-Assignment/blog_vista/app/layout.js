@@ -1,7 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Blog Vista",
+  title: "BlogMama",
   description: "A responsive blog website",
 };
 
