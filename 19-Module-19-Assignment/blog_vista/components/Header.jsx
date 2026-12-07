@@ -38,7 +38,7 @@ export default function Header() {
                 paintOrder: "stroke fill",
               }}>
               Blog
-              <span className="text-blue-500">Vista</span>
+              <span className="text-blue-500">Mama</span>
             </span>
           </Link>
 

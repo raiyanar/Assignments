@@ -23,7 +23,7 @@ export default function Footer() {
                   paintOrder: "stroke fill",
                 }}>
                 Blog
-                <span className="text-blue-400">Vista</span>
+                <span className="text-blue-400">Mama</span>
               </span>
             </Link>
 
@@ -74,7 +74,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">&copy; 2026 Blog Vista. All rights reserved.</div>
+        <div className="border-t border-gray-800 pt-8 text-center text-gray-500 text-sm">&copy; 2026 Blog Mama. All rights reserved.</div>
       </div>
     </footer>
   );
