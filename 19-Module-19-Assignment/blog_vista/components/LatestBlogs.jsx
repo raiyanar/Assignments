@@ -25,7 +25,7 @@ export default function LatestBlogs() {
     fetchBlogs();
   }, []);
 
-  if (loading) return <p className="text-center py-10 text-green-500">Loading blogs...</p>;
+  if (loading) return <p className="text-center py-10 text-blue-600">Loading blogs...</p>;
   if (error) return <p className="text-center text-red-500 py-10">{error}</p>;
 
   return (

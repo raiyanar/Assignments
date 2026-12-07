@@ -36,10 +36,10 @@ export default function Subscription() {
   }
 
   return (
-    <section className="bg-gray-500 text-black py-20 px-4">
+    <section className="bg-indigo-700 text-black py-20 px-4">
       <div className="max-w-2xl mx-auto text-center">
-        <h2 className="text-2xl md:text-3xl font-bold mb-6">Subscribe to our newsletter</h2>
-        <p className="text-green-400 mb-8">Get the latest blogs delivered to your inbox.</p>
+        <h2 className="text-2xl md:text-3xl font-bold mb-6 text-white">Subscribe to our newsletter</h2>
+        <p className="text-white mb-8">Get the latest blogs delivered to your inbox.</p>
 
         <form onSubmit={handleSubmit} className="flex flex-col sm:flex-row gap-3 justify-center items-center">
           <input
@@ -47,7 +47,7 @@ export default function Subscription() {
             placeholder="Enter your email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className="px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-80 bg-black text-gray-500"
+            className="px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-80 bg-white text-gray-500"
             required
           />
           <button type="submit" disabled={loading} className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 disabled:opacity-50 transition-colors">
