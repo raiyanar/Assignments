@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: "Tahoma", Geneva, sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --font-sans: "Comic Neue", "Patrick Hand", "Fredoka", "Nunito", "Quicksand", "Chalkboard SE", "Comic Sans MS", cursive, sans-serif;
+  --font-mono: "Space Mono", "Cutive Mono", "Courier Prime", "Comic Sans MS", monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
 }
