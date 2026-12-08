@@ -18,27 +18,47 @@ export default function Header() {
   };
 
   return (
-    <header className="bg-white border-b">
+    <header className="bg-white border-b sticky top-0 z-50 border-b-blue-950">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <Link href="/" className="group inline-flex items-center gap-3 select-none">
-            {/* Custom Geometric "BV" + Spark SVG Emblem */}
-            <span className="relative flex h-10 w-10 items-center justify-center rounded-2xl bg-linear-to-tr from-blue-600 via-indigo-600 to-cyan-500 border-2 border-black shadow-[2px_2px_0px_#000000] group-hover:rotate-3 group-hover:scale-105 transition-all duration-300">
-              <svg viewBox="0 0 24 24" fill="none" className="w-6 h-6 text-white" xmlns="http://w3.org">
-                <path d="M4 6L10.5 19L15 10L12.5 5" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-                <path d="M17.5 4L18.3 6.2L20.5 7L18.3 7.8L17.5 10L16.7 7.8L14.5 7L16.7 6.2L17.5 4Z" fill="#BAE6FD" />
-              </svg>
-            </span>
-
-            {/* Fat Wordmark with Bold Black Border */}
+          <Link
+            href="/"
+            className="group relative inline-flex items-center gap-3.5 rounded-2xl p-px overflow-hidden select-none shadow-[0_4px_20px_-4px_rgba(37,99,235,0.18)] transition-transform duration-500 ease-out hover:scale-[1.02]">
+            {/* 1. Continuous Orbital Light Beam (Border Background Animation) */}
             <span
-              className="text-2xl sm:text-3xl font-black tracking-tight text-white leading-none drop-shadow-[2px_2px_0px_#000000]"
-              style={{
-                WebkitTextStroke: "4px #000000",
-                paintOrder: "stroke fill",
-              }}>
-              Blog
-              <span className="text-blue-500">Mama</span>
+              aria-hidden="true"
+              className="pointer-events-none absolute inset-[-150%] bg-[conic-gradient(from_0deg,transparent_0deg,transparent_280deg,#38bdf8_320deg,#2563eb_345deg,transparent_360deg)] animate-[orbital-spin_5s_linear_infinite]"
+            />
+
+            {/* 2. Frosted Dual-Surface Capsule (Adapts to White & Black Backgrounds) */}
+            <span className="relative flex items-center gap-3.5 rounded-[15px] bg-zinc-500/8 backdrop-blur-xl px-3.5 py-2 ring-1 ring-inset ring-zinc-500/20 overflow-hidden">
+              {/* 3. Ambient Breathing Aurora Mesh Behind Logo */}
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -inset-4 bg-[radial-gradient(circle_at_30%_50%,rgba(56,189,248,0.16),transparent_60%),radial-gradient(circle_at_80%_50%,rgba(99,102,241,0.16),transparent_60%)] animate-[ambient-breathe_7s_ease-in-out_infinite]"
+              />
+
+              {/* Trillion-Dollar Emblem: Obsidian Titanium with Specular Sweep */}
+              <span className="relative z-10 flex h-9 w-9 items-center justify-center overflow-hidden rounded-xl bg-linear-to-b from-zinc-800 to-zinc-950 ring-1 ring-inset ring-white/15 shadow-[0_2px_10px_rgba(0,0,0,0.25)]">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 -translate-x-full bg-linear-to-r from-transparent via-white/25 to-transparent animate-[emblem-sweep_6s_ease-in-out_infinite]"
+                />
+                <svg viewBox="0 0 24 24" fill="none" className="relative z-10 w-4.5 h-4.5 text-white" xmlns="http://w3.org">
+                  <path d="M4 6L10.5 19L15 10L12.5 5" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M17.5 4L18.3 6.2L20.5 7L18.3 7.8L17.5 10L16.7 7.8L14.5 7L16.7 6.2L17.5 4Z" className="fill-sky-300" />
+                </svg>
+              </span>
+
+              {/* Architectural Wordmark: Anodized Platinum & Cobalt Light Sweep */}
+              <span className="relative z-10 text-2xl sm:text-3xl tracking-[-0.035em] leading-none inline-flex items-baseline pr-1">
+                <span className="font-bold bg-[linear-gradient(110deg,#52525b,42%,#a1a1aa,50%,#52525b,58%,#52525b)] bg-size-[250%_100%] bg-clip-text text-transparent animate-[trillion-sheen_6s_ease-in-out_infinite]">
+                  Blog
+                </span>
+                <span className="font-medium bg-[linear-gradient(110deg,#2563eb,42%,#7dd3fc,50%,#2563eb,58%,#2563eb)] bg-size-[250%_100%] bg-clip-text text-transparent animate-[trillion-sheen_6s_ease-in-out_infinite]">
+                  Mama
+                </span>
+              </span>
             </span>
           </Link>
 
@@ -52,7 +72,7 @@ export default function Header() {
             <Link href="/blogs" className="text-gray-600 hover:text-gray-900">
               Blogs
             </Link>
-            <span className="text-gray-400 cursor-not-allowed select-none">Categories</span>
+            <span className="text-gray-600 cursor-default pointer-events-none select-none">Categories</span>
             <Link href="/contact" className="text-gray-600 hover:text-gray-900">
               Contact
             </Link>
@@ -74,8 +94,8 @@ export default function Header() {
             ) : (
               /* Desktop: Replaced Links with non-interactive spans */
               <div className="flex items-center gap-3 select-none">
-                <span className="bg-gray-600/50  px-3 py-1 text-black rounded text-sm cursor-not-allowed">Login</span>
-                <span className="bg-blue-600/50 text-white px-3 py-1 rounded text-sm cursor-not-allowed">Signup</span>
+                <span className="bg-gray-600  px-3 py-1 text-white rounded text-sm cursor-default pointer-events-none select-none">Login</span>
+                <span className="bg-blue-600 text-white px-3 py-1 rounded text-sm cursor-default pointer-events-none select-none">Signup</span>
               </div>
             )}
           </nav>
@@ -98,7 +118,7 @@ export default function Header() {
             <Link href="/blogs" className="block px-4 py-2 text-gray-600 hover:bg-gray-50">
               Blogs
             </Link>
-            <span className="block px-4 py-2 text-gray-400 cursor-not-allowed select-none">Categories</span>
+            <span className="block px-4 py-2 text-gray-600 cursor-default pointer-events-none select-none">Categories</span>
             <Link href="/contact" className="block px-4 py-2 text-gray-600 hover:bg-gray-50">
               Contact
             </Link>
@@ -123,8 +143,8 @@ export default function Header() {
             ) : (
               /* Mobile: Replaced Links with non-interactive spans */
               <div className="px-4 pt-2 pb-2 space-y-2 select-none">
-                <span className="block px-4 py-2 text-gray-400 text-sm cursor-not-allowed">Login</span>
-                <span className="block px-4 py-2 bg-blue-600/50 text-white rounded text-sm cursor-not-allowed">Signup</span>
+                <span className="block px-4 py-2 text-black  bg-blue-400 rounded text-sm  cursor-default pointer-events-none select-none">Login</span>
+                <span className="block px-4 py-2 bg-blue-600 text-white rounded text-sm  cursor-default pointer-events-none select-none">Signup</span>
               </div>
             )}
           </div>
