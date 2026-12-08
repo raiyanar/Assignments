@@ -80,16 +80,46 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-bold mb-4">Follow Us</h3>
-            <div className="flex gap-4">
-              <a href="#" className="text-gray-400 hover:text-white">
-                Facebook
+            <h3 className="mb-4 text-xs font-semibold uppercase tracking-[0.2em] text-zinc-400">Connect</h3>
+
+            <div className="flex items-center gap-3">
+              {/* Facebook — Signature Blue (#1877F2) */}
+              <a
+                href="#"
+                aria-label="Facebook"
+                className="group relative flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/3 text-zinc-400 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.08)] backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#1877F2]/50 hover:bg-[#1877F2]/15 hover:text-[#1877F2] hover:shadow-[0_10px_25px_-5px_rgba(24,119,242,0.4)]">
+                <svg className="h-4 w-4 transition-transform duration-300 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                </svg>
               </a>
-              <a href="#" className="text-gray-400 hover:text-white">
-                Twitter
+
+              {/* X (Twitter) — Crisp Pure White & Silver Glow */}
+              <a
+                href="#"
+                aria-label="X (Twitter)"
+                className="group relative flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/3 text-zinc-400 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.08)] backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-white/40 hover:bg-white/15 hover:text-white hover:shadow-[0_10px_25px_-5px_rgba(255,255,255,0.25)]">
+                <svg className="h-4 w-4 transition-transform duration-300 group-hover:scale-110" fill="currentColor" viewBox="0 0 24 24">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                </svg>
               </a>
-              <a href="#" className="text-gray-400 hover:text-white">
-                Instagram
+
+              {/* Instagram — Pink/Magenta/Amber Gradient Glow */}
+              <a
+                href="#"
+                aria-label="Instagram"
+                className="group relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-white/3 text-zinc-400 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.08)] backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-0.5 hover:border-[#E1306C]/50 hover:text-white hover:shadow-[0_10px_25px_-5px_rgba(225,48,108,0.45)]">
+                {/* Subtle Instagram Gradient Fill on Hover */}
+                <span className="pointer-events-none absolute inset-0 bg-linear-to-tr from-[#F58529]/25 via-[#DD2A7B]/25 to-[#8134AF]/25 opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                <svg
+                  className="relative z-10 h-4 w-4 transition-all duration-300 group-hover:scale-110 group-hover:text-[#F77737]"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth={1.75}
+                  viewBox="0 0 24 24">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
               </a>
             </div>
           </div>
