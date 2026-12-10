@@ -57,6 +57,12 @@
     "19. Module 19 DSA": true,
     "20. Module 20 DSA": true,
     ".vscode": true,
-    "19-Module-19-Assignment": true
+    "19-Module-19-Assignment": true,
+    "0. PracticeNotOnlyOstad\\Python\\175-Implement the Luhn Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\174-Implement the Selection Sort Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\173_Implement the Quicksort Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\172-Implement the Merge Sort Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\171-Implement the Bisection Method": true,
+    "0. PracticeNotOnlyOstad\\Python\\170-Implement the Binary Search Algorithm": true
   }
 }
