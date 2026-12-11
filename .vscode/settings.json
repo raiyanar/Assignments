@@ -64,6 +64,10 @@
     "0. PracticeNotOnlyOstad\\Python\\172-Implement the Merge Sort Algorithm": true,
     "0. PracticeNotOnlyOstad\\Python\\171-Implement the Bisection Method": true,
     "0. PracticeNotOnlyOstad\\Python\\170-Implement the Binary Search Algorithm": true,
-    "0. PracticeNotOnlyOstad\\Python\\176-Implement the Tower of Hanoi Algorithm": true
+    "0. PracticeNotOnlyOstad\\Python\\176-Implement the Tower of Hanoi Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\181-Implement the Depth-First Search Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\180-Implement the Breadth-First Search Algorithm": true,
+    "0. PracticeNotOnlyOstad\\Python\\179-Build an Adjacency List to Matrix Converter": true,
+    "0. PracticeNotOnlyOstad\\Python\\178-Implement the Shortest Path Algorithm": true
   }
 }
